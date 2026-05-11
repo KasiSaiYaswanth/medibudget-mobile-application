@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "576013239257",
+    "project_id": "medibudget-b9a58",
+    "storage_bucket": "medibudget-b9a58.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:576013239257:android:b8bf62a721f403455fcfc8",
+        "android_client_info": {
+          "package_name": "com.medibudget.mobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "576013239257-a44773hi8uensv5vvfhbv842quavphlu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.medibudget.mobile",
+            "certificate_hash": "707048666F3C1C06A82B4C3BEAF79B9BC3F10122"
+          }
+        },
+        {
+          "client_id": "576013239257-b03ak3o0qis8e8mqngj69kkitm6q2v42.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwux-dM0qp0-dwEOFqZmFWbegrLcn4DGM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "576013239257-b03ak3o0qis8e8mqngj69kkitm6q2v42.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
