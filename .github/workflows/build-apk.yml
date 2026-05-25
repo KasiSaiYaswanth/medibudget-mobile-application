@@ -32,7 +32,7 @@ jobs:
         run: flutter pub get
 
       - name: Generate Code (Build Runner)
-        run: dart run build_runner build --delete-conflicting-outputs
+        run: flutter pub run build_runner build --delete-conflicting-outputs
 
       - name: Build APK
         run: flutter build apk --release
